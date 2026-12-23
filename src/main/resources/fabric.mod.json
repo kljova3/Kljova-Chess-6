@@ -1,0 +1,5 @@
+{"schemaVersion":1,"id":"kljovachess","version":"1.0.0","name":"Kljova Chess Speedrun","authors":["Kljova"],
+"description":"Mobs challenge you to chess instead of attacking. YouTube: Kljova","environment":"*",
+"entrypoints":{"main":["kljova.KljovaMod"],"client":["kljova.KljovaClient"]},
+"mixins":["kljova.mixins.json"],
+"depends":{"minecraft":"1.21.1","fabricloader":">=0.16.0","fabric-api":"*","java":">=21"}}

@@ -1,0 +1,1 @@
+{"move": {"sounds": ["kljovachess:move"]}, "capture": {"sounds": ["kljovachess:capture"]}, "slide": {"sounds": ["kljovachess:slide"]}, "tick": {"sounds": ["kljovachess:tick"]}, "brilliant": {"sounds": ["kljovachess:brilliant"]}, "vs": {"sounds": ["kljovachess:vs"]}, "win": {"sounds": ["kljovachess:win"]}, "lose": {"sounds": ["kljovachess:lose"]}}
